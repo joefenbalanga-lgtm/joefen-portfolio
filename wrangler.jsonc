@@ -1,0 +1,15 @@
+{
+  "name": "joefen-portfolio",
+  // Linista Cloudflare account. Check `npx wrangler whoami` before deploying.
+  "account_id": "b89d6d66c9e482ac42ac82475fe0677d",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  },
+  // A route, not a custom domain: the Linista Worker has a wildcard route
+  // (*.linista.app/*), and routes win over custom domains on the same hostname.
+  // This more specific route wins over that wildcard.
+  "routes": [
+    { "pattern": "joefen.linista.app/*", "zone_name": "linista.app" }
+  ]
+}
