@@ -1,0 +1,9 @@
+{
+  "name": "joefen-portfolio",
+  "private": true,
+  "description": "Joefen's web-services landing pages (joefen.linista.app). Static files in public/, served by a Cloudflare Worker.",
+  "scripts": {
+    "build": "echo \"No build step: the site is the static files in public/\"",
+    "deploy": "npx wrangler deploy"
+  }
+}
