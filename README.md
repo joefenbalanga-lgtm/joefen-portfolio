@@ -10,6 +10,8 @@ Static site served by a Cloudflare Worker (static assets only) at https://joefen
 
 ## Deploy
 
+Pushing to `main` deploys automatically through Cloudflare Workers Builds (Linista account). To deploy by hand instead:
+
 ```
 npx wrangler deploy
 ```
