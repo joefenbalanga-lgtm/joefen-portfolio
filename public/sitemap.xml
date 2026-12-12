@@ -3,15 +3,15 @@
   <url>
     <loc>https://joefen.linista.app/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://joefen.linista.app/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://joefen.linista.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://joefen.linista.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://joefen.linista.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joefen.linista.app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joefen.linista.app/"/>
   </url>
   <url>
-    <loc>https://joefen.linista.app/en/</loc>
+    <loc>https://joefen.linista.app/tl/</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://joefen.linista.app/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://joefen.linista.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://joefen.linista.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://joefen.linista.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joefen.linista.app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joefen.linista.app/"/>
   </url>
 </urlset>
